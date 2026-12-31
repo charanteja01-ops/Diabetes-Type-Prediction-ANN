@@ -1,2 +1,3 @@
 app  : 
-https://diabetes-type-prediction-ann-9vvpgighxddzaxxu6eogvt.streamlit.app/
+https://diabetes-type-prediction-ann-dhk6n2mcvlnm6ydynpphvx.streamlit.app/
+
