@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+
+# Dataset
+diabetes_large_dataset.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
